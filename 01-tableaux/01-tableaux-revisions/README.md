@@ -556,3 +556,16 @@ Exclude zero.
 Occurrences: 2
 
 ***
+
+- revision_78.c: Write a C program that finds the third least frequent distinct even number in an array.
+- Only consider numbers appearing at most three times.
+- Exclude zero.
+- If two numbers have the same frequency, prioritize the smallest number.
+- Display the number and its number of occurrences.
+- If there are fewer than three eligible distinct numbers, display an appropriate message.
+- int numbers[] = {8, -4, 12, -8, 8, -4, 6, 12, -8, 8, -4, 12, 14, -10, 6, 8, 10, 10, 5, 5, 0};
+- Third least frequent even number: -8
+Occurrences: 2
+
+***
+
