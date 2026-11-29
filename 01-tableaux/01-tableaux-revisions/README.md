@@ -590,3 +590,13 @@ Occurrences: 3
 
 ***
 
+- revision_81.c: Write a C program that finds the third smallest distinct positive number in an array.
+- Only consider multiples of 5 appearing at least twice and at most three times.
+- Display the number and its number of occurrences.
+- If there are fewer than three eligible distinct numbers, display an appropriate message.
+- int numbers[] = {25, 10, 5, 20, 15, 25, 10, 5, 20, 15, 5, 30, 5, 20, 35, 30, -5, -5, 8, 8, 0, 0};
+- Third smallest positive multiple of 5: 20
+Occurrences: 3
+
+***
+
