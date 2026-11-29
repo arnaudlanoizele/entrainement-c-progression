@@ -569,3 +569,13 @@ Occurrences: 2
 
 ***
 
+- revision_79.c: Write a C program that finds the third largest distinct negative number in an array.
+- Only consider multiples of 3 appearing at least twice and at most three times.
+- Display the number and its number of occurrences.
+- If there are fewer than three eligible distinct numbers, display an appropriate message.
+- int numbers[] = {-12, -3, -9, -6, -15, -12, -3, -9, -6, -18, -3, -9, -6, -6, -15, -21, -18, -4, -4, 9, 9, 0, 0};
+- Third largest negative multiple of 3: -12
+Occurrences: 2
+
+***
+
