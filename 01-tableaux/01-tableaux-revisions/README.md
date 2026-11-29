@@ -579,3 +579,14 @@ Occurrences: 2
 
 ***
 
+- revision_80.c: Write a C program that finds the third most frequent distinct odd number in an array.
+- Only consider numbers appearing at least twice and at most four times.
+- If two numbers have the same frequency, prioritize the smallest number.
+- Display the number and its number of occurrences.
+- If there are fewer than three eligible distinct numbers, display an appropriate message.
+- int numbers[] = {7, -3, 9, -5, 7, -3, 9, -5, 7, -3, 9, -5, 7, -3, 11, 11, 11, 11, 11, -9, -9, 13, 4, 4, 4, 4, 0, 0};
+- Third most frequent odd number: -5
+Occurrences: 3
+
+***
+
