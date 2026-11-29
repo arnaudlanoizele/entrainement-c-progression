@@ -502,3 +502,14 @@ Occurrences: 3
 
 ***
 
+- revision_73.c: Write a C program that finds the third smallest distinct number appearing at least twice in an array.
+- Only consider multiples of 3.
+- Exclude zero.
+- Display the number and its number of occurrences.
+- If there are fewer than three eligible distinct numbers, display an appropriate message.
+- int numbers[] = {9, -6, 12, -3, 9, -12, -6, -3, 12, -12, -3, 6, 6, 15, -15, 8, 8, 0, 0, 0};
+- Third smallest multiple of 3 appearing at least twice: -3
+Occurrences: 3
+
+***
+
