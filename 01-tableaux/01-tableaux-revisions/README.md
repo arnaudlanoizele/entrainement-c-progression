@@ -546,3 +546,13 @@ Occurrences: 3
 
 ***
 
+- revision_77.c: Write a C program that finds the third smallest distinct number appearing at most twice in an array.
+- Only consider multiples of 4.
+Exclude zero.
+- Display the number and its number of occurrences.
+- If there are fewer than three eligible distinct numbers, display an appropriate message.
+- int numbers[] = {12, -8, 4, -16, 12, -4, -8, 20, -12, 4, -16, -4, -16, 8, -20, 8, 6, 6, 0, 0};
+- Third smallest multiple of 4 appearing at most twice: -8
+Occurrences: 2
+
+***
