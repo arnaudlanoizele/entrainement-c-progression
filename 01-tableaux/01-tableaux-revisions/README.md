@@ -535,3 +535,14 @@ Occurrences: 1
 
 ***
 
+- revision_76.c: Write a C program that finds the third most frequent distinct negative number in an array.
+- Only consider numbers appearing at most three times.
+- If two numbers have the same frequency, prioritize the largest number.
+- Display the number and its number of occurrences.
+- If there are fewer than three eligible distinct numbers, display an appropriate message.
+- int numbers[] = {-8, -3, -12, -5, -8, -3, -12, -5, -8, -3, -12, -5, -12, -2, -2, -10, -10, -7, 6, 6, 6, 0, 0};
+- Third most frequent negative number: -8
+Occurrences: 3
+
+***
+
