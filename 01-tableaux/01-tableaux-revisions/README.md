@@ -524,3 +524,14 @@ Occurrences: 2
 
 ***
 
+- revision_75.c: Write a C program that finds the third largest distinct number appearing at most three times in an array.
+- Only consider multiples of 5.
+- Exclude zero.
+- Display the number and its number of occurrences.
+- If there are fewer than three eligible distinct numbers, display an appropriate message.
+- int numbers[] = {25, -10, 15, 30, 25, 10, -5, 30, 20, 15, 30, 25, 30, -10, 10, 35, 5, 5, 7, 7, 0, 0};
+- Third largest multiple of 5 appearing at most three times: 20
+Occurrences: 1
+
+***
+
