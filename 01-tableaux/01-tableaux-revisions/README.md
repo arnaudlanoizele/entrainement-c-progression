@@ -513,3 +513,14 @@ Occurrences: 3
 
 ***
 
+- revision_74.c: Write a C program that finds the third least frequent distinct odd number in an array.
+- Only consider numbers appearing at least twice.
+- If two numbers have the same frequency, prioritize the largest number.
+- Display the number and its number of occurrences.
+- If there are fewer than three eligible distinct numbers, display an appropriate message.
+- int numbers[] = {7, -3, 9, 5, 7, -3, 9, -5, 5, 7, -5, 9, 5, 7, 11, 11, -9, 4, 4, 0, 0};
+- Third least frequent odd number: -5
+Occurrences: 2
+
+***
+
