@@ -621,3 +621,14 @@ Occurrences: 2
 Occurrences: 3
 
 ***
+
+- revision_84.c: Write a C program that finds the third largest distinct negative even number in an array.
+- Only consider numbers appearing at least three times and at most five times.
+- Display the number and its number of occurrences.
+- If there are fewer than three eligible distinct numbers, display an appropriate message.
+-int numbers[] = {-4, -8, -12, -6, -2, -4, -8, -12, -6, -2, -4, -8, -12, -6, -2, -2, -2, -2, -8, -12, -10, -10, -14, -14, -14, -3, -3, -3, 4, 4, 4, 0, 0, 0};
+- Third largest negative even number: -8
+Occurrences: 4
+
+***
+
