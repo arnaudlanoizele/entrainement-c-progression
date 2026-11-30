@@ -712,3 +712,16 @@ Total pairs: 6
 
 ***
 
+- revision_92.c: Write a C program that finds all distinct pairs of odd numbers whose sum is equal to 12.
+- Each pair must contain elements from two different indices. Duplicate and reversed pairs must not be displayed. Display each valid pair and the total number of distinct pairs.
+- int numbers[] = {3, 9, 4, 8, -3, 15, 5, 7, 3, 9, 6, 6, -5, 17, 1, 11, 5, 7, 0, 12, -3, 15, 2, 10, 13, -1};
+- Pair: 3 + 9 = 12
+Pair: -3 + 15 = 12
+Pair: 5 + 7 = 12
+Pair: -5 + 17 = 12
+Pair: 1 + 11 = 12
+Pair: 13 + -1 = 12
+Total pairs: 6
+
+***
+
