@@ -739,4 +739,16 @@ Total pairs: 6
 
 ***
 
+- revision_94.c: Write a C program that finds all distinct pairs of numbers whose sum is equal to 9.
+- Each pair must contain one even number and one odd number. Both numbers must be strictly positive and must come from two different indices. Duplicate and reversed pairs must not be displayed.
+- Display each valid pair and the total number of distinct pairs.
+- int numbers[] = {2, 7, 3, 6, -1, 10, 4, 5, 7, 2, 8, 1, 0, 9, -3, 12, 6, 3, 5, 4, 1, 8, 11, -2, 14, -5};
+- Pair: 2 + 7 = 9
+Pair: 3 + 6 = 9
+Pair: 4 + 5 = 9
+Pair: 8 + 1 = 9
+Total pairs: 4
+
+***
+
 - 
