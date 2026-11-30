@@ -600,3 +600,14 @@ Occurrences: 3
 
 ***
 
+- revision_82.c: Write a C program that finds the third least frequent distinct negative number in an array.
+- Only consider multiples of 4 appearing at least twice and at most four times.
+- If two numbers have the same frequency, prioritize the largest number.
+- Display the number and its number of occurrences.
+- If there are fewer than three eligible distinct numbers, display an appropriate message.
+- int numbers[] = {-8, -12, -4, -16, -20, -8, -12, -4, -16, -20, -8, -12, -20, -24, -20, -20, -28, -28, -6, -6, 4, 4, 0, 0};
+- Third least frequent negative multiple of 4: -28
+Occurrences: 2
+
+***
+
