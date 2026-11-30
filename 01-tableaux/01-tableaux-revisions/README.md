@@ -764,3 +764,15 @@ Total pairs: 5
 
 ***
 
+- revision_96.c: Write a C program that finds all distinct pairs of numbers whose sum is equal to 8.
+- Both numbers must have the same sign (both strictly positive or both strictly negative) and must be even.
+- The elements must come from two different indices. Duplicate and reversed pairs must not be displayed.
+- Display each valid pair and the total number of distinct pairs.
+- int numbers[] = {2, 6, -4, 12, 4, 4, 3, 5, 6, 2, -2, 10, 0, 8, -6, 14, 1, 7, 4, 6, -3, 11, 2, 0, 8};
+- Pair: 2 + 6 = 8
+Pair: 4 + 4 = 8
+Total pairs: 2
+
+***
+
+- 
