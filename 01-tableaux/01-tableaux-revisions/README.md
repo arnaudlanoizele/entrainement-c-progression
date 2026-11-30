@@ -611,3 +611,13 @@ Occurrences: 2
 
 ***
 
+- revision_83.c: Write a C program that finds the third most frequent distinct positive number in an array.
+- Only consider multiples of 3 appearing at least twice and at most four times.
+- If two numbers have the same frequency, prioritize the smallest number.
+- Display the number and its number of occurrences.
+- If there are fewer than three eligible distinct numbers, display an appropriate message
+- int numbers[] = {12, 6, 9, 3, 15, 12, 6, 9, 3, 15, 12, 6, 9, 3, 15, 12, 6, 15, 15, 18, 18, 21, -3, -3, 8, 8, 0, 0};
+- Third most frequent positive multiple of 3: 3
+Occurrences: 3
+
+***
