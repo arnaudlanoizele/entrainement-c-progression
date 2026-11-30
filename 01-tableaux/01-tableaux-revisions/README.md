@@ -751,4 +751,16 @@ Total pairs: 4
 
 ***
 
-- 
+- revision_95.c: Write a C program that finds all distinct pairs of numbers whose sum is equal to -10.
+- Both numbers must be strictly negative and have the same parity (both even or both odd). The elements must come from two different indices. Duplicate and reversed pairs must not be displayed.
+- Display each valid pair and the total number of distinct pairs.
+- int numbers[] = {-2, -8, -3, -7, -2, -5, -5, -8, -4, -6, -1, -9, -3, -7, 0, -10, 2, -12, -4, -6, -1, -9, 5, -15};
+- Pair: -2 + -8 = -10
+Pair: -3 + -7 = -10
+Pair: -5 + -5 = -10
+Pair: -4 + -6 = -10
+Pair: -1 + -9 = -10
+Total pairs: 5
+
+***
+
