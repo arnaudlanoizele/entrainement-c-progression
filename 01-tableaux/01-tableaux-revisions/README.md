@@ -653,3 +653,13 @@ Last number: 12
 
 ***
 
+- revision_87.c: Write a C program that finds the longest contiguous sequence of alternating even and odd numbers in an array.
+- Display the length of this sequence, its first number and its last number.
+- If two sequences have the same length, prioritize the first one encountered.
+- int numbers[] = {4, 7, 2, 8, 3, 6, 9, 12, 5, 10, 14, 7, 4, 9, 2, 8, 3};
+- Longest alternating sequence: 7
+First number: 8
+Last number: 10
+
+***
+
