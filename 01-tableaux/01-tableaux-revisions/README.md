@@ -725,3 +725,18 @@ Total pairs: 6
 
 ***
 
+- revision_93.c: Write a C program that finds all distinct pairs of numbers whose sum is equal to 5 and whose elements have opposite signs.
+- Each pair must contain one strictly positive number and one strictly negative number. The elements must come from two different indices. Duplicate and reversed pairs must not be displayed.
+- Display each valid pair and the total number of distinct pairs.
+- int numbers[] = {-3, 8, 2, 3, 7, -2, -3, 8, 0, 5, -5, 10, 1, 4, 9, -4, 7, -2, 10, -5, -1, 6, 12, -7, 6, -1};
+- Pair: -3 + 8 = 5
+Pair: 7 + -2 = 5
+Pair: -5 + 10 = 5
+Pair: 9 + -4 = 5
+Pair: -1 + 6 = 5
+Pair: 12 + -7 = 5
+Total pairs: 6
+
+***
+
+- 
