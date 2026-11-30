@@ -684,3 +684,18 @@ Last number: 1
 
 ***
 
+- revision_90.c: Write a C program that finds all distinct pairs of numbers in an array whose sum is equal to 10.
+- Each pair must contain two elements at different indices.
+- Do not display the same pair more than once, regardless of the order of its numbers.
+- Display each pair and the total number of distinct pairs found.
+- int numbers[] = {4, 6, 3, 7, 4, 8, 2, 6, 5, 5, -2, 12, 7, 3, 0, 10, 8, 2};
+- Pair: 4 + 6 = 10
+Pair: 3 + 7 = 10
+Pair: 8 + 2 = 10
+Pair: 5 + 5 = 10
+Pair: -2 + 12 = 10
+Pair: 0 + 10 = 10
+Total distinct pairs: 6
+
+***
+
