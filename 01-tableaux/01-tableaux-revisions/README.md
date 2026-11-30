@@ -643,3 +643,13 @@ Occurrences: 3
 
 ***
 
+- revision_86.c: Write a C program that finds the longest contiguous strictly increasing sequence in an array.
+- Display the length of this sequence, its first number and its last number.
+- If two sequences have the same length, prioritize the first one encountered.
+- int numbers[] = {7, 3, 5, 8, 2, 4, 6, 9, 12, 1, 3, 5, 7, 10, 4, 4, 8};
+- Longest increasing sequence: 5
+First number: 2
+Last number: 12
+
+***
+
