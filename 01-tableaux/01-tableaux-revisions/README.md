@@ -673,3 +673,14 @@ Last number: -2
 
 ***
 
+- revision_89.c: Write a C program that finds the longest contiguous sequence of consecutive numbers in an array.
+- Each number in the sequence must be exactly one greater than the previous number.
+- Display the length of this sequence, its first number and its last number.
+- If two sequences have the same length, prioritize the last one encountered.
+- int numbers[] = {4, 5, 6, 2, 3, 4, 5, 6, 12, 13, -3, -2, -1, 0, 1, 8, 8, 9, 10};
+- Longest consecutive sequence: 5
+First number: -3
+Last number: 1
+
+***
+
