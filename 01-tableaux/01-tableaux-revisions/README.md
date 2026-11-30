@@ -699,3 +699,16 @@ Total distinct pairs: 6
 
 ***
 
+- revision_91.c: Write a C program that finds all distinct pairs of numbers whose sum is equal to 6.
+- Each pair must contain elements from two different indices. Duplicate and reversed pairs must not be displayed. Display each valid pair and the total number of distinct pairs.
+- int numbers[] = {2, 4, -3, 9, 2, 3, 3, 4, 0, 6, -2, 8, 9, -3, 1, 5, 8, -2, 7, 12};
+- Pair: 2 + 4 = 6
+Pair: -3 + 9 = 6
+Pair: 3 + 3 = 6
+Pair: 0 + 6 = 6
+Pair: -2 + 8 = 6
+Pair: 1 + 5 = 6
+Total pairs: 6
+
+***
+
