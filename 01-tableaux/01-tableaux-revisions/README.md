@@ -1094,3 +1094,108 @@ Total pairs: 6
 
 </details>
 
+***
+
+---
+
+## Prochaines étapes / Upcoming sections
+
+<details>
+<summary><strong>10 - Recherche de triplets / Triplet search</strong></summary>
+
+- [Dossier des exercices](10-recherche-de-triplets/)
+- Statut : À venir / Coming soon
+
+</details>
+
+<details>
+<summary><strong>11 - Inversion de tableaux / Array reversal</strong></summary>
+
+- [Dossier des exercices](11-inversion-de-tableaux/)
+- Statut : À venir / Coming soon
+
+</details>
+
+<details>
+<summary><strong>12 - Décalage et rotation / Array shifting and rotation</strong></summary>
+
+- [Dossier des exercices](12-decalage-et-rotation/)
+- Statut : À venir / Coming soon
+
+</details>
+
+<details>
+<summary><strong>13 - Manipulation de tableaux / Array manipulation</strong></summary>
+
+- [Dossier des exercices](13-manipulation-de-tableaux/)
+- Statut : À venir / Coming soon
+
+</details>
+
+<details>
+<summary><strong>14 - Suppression de doublons / Duplicate removal</strong></summary>
+
+- [Dossier des exercices](14-suppression-de-doublons/)
+- Statut : À venir / Coming soon
+
+</details>
+
+<details>
+<summary><strong>15 - Algorithmes de tri / Sorting algorithms</strong></summary>
+
+- [Dossier des exercices](15-algorithmes-de-tri/)
+- Statut : À venir / Coming soon
+
+</details>
+
+<details>
+<summary><strong>16 - Comparaison de tableaux / Array comparison</strong></summary>
+
+- [Dossier des exercices](16-comparaison-de-tableaux/)
+- Statut : À venir / Coming soon
+
+</details>
+
+<details>
+<summary><strong>17 - Fusion de tableaux / Array merging</strong></summary>
+
+- [Dossier des exercices](17-fusion-de-tableaux/)
+- Statut : À venir / Coming soon
+
+</details>
+
+<details>
+<summary><strong>18 - Tableaux à deux dimensions / Two-dimensional arrays</strong></summary>
+
+- [Dossier des exercices](18-tableaux-deux-dimensions/)
+- Statut : À venir / Coming soon
+
+</details>
+
+<details>
+<summary><strong>19 - Défis algorithmiques / Algorithmic challenges</strong></summary>
+
+- [Dossier des exercices](19-defis-algorithmiques/)
+- Statut : À venir / Coming soon
+
+</details>
+
+<details>
+<summary><strong>20 - Examen blanc / Mock exam</strong></summary>
+
+- [Dossier des exercices](20-examen-blanc/)
+- Statut : À venir / Coming soon
+
+</details>
+
+---
+
+## Objectif pédagogique / Learning objective
+
+Maîtriser les tableaux, les boucles, les conditions et le raisonnement algorithmique avant de passer au niveau 2 : les fonctions.
+
+Master arrays, loops, conditions and algorithmic reasoning before moving on to Level 2: functions.
+
+La progression repose sur la maîtrise des notions et non sur un nombre prédéfini d'exercices.
+
+Progress is based on mastering concepts rather than completing a predefined number of exercises.
