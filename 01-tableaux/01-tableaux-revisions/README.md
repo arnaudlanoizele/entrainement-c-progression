@@ -803,4 +803,17 @@ Total pairs: 7
 
 ***
 
+- revision_99.c: Write a C program that finds all distinct pairs of numbers whose sum is equal to 20.
+- One number must be a multiple of 3 and the other a multiple of 5, regardless of their order. Both numbers must be non-zero.
+- The elements must come from two different indices. Duplicate and reversed pairs must not be displayed.
+- Display each valid pair and the total number of distinct pairs.
+- int numbers[] = {15, 5, 8, 12, -15, 35, 10, 10, 30, -10, 5, 15, 3, 17, 0, 20, -25, 45, 6, 14, 35, -15, -10, 30, 45, -25, 9, 11};
+- Pair: 15 + 5 = 20
+Pair: -15 + 35 = 20
+Pair: 30 + -10 = 20
+Pair: -25 + 45 = 20
+Total pairs: 4
+
+***
+
 - 
