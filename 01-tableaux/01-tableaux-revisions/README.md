@@ -775,4 +775,16 @@ Total pairs: 2
 
 ***
 
+- revision_97.c: Write a C program that finds all distinct pairs of numbers whose sum is equal to 18.
+- Both numbers must be multiples of 3, non-zero, and have the same sign (both strictly positive or both strictly negative).
+- The elements must come from two different indices. Duplicate and reversed pairs must not be displayed.
+- Display each valid pair and the total number of distinct pairs.
+- int numbers[] = {3, 15, -3, 21, 6, 12, 9, 9, 15, 3, 4, 14, 0, 18, -6, 24, 12, 6, 8, 10, -9, 27, 9, 0, 18, 5, 13};
+- Pair: 3 + 15 = 18
+Pair: 6 + 12 = 18
+Pair: 9 + 9 = 18
+Total pairs: 3
+
+***
+
 - 
