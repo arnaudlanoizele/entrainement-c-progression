@@ -787,4 +787,20 @@ Total pairs: 3
 
 ***
 
+- revision_98.c: Write a C program that finds all distinct pairs of numbers whose sum is equal to 0.
+- Both numbers must be non-zero and multiples of either 3 or 5.
+- The elements must come from two different indices. Duplicate and reversed pairs must not be displayed.
+- Display each valid pair and the total number of distinct pairs.
+- int numbers[] = {-3, 3, 5, -5, 4, -4, -9, 9, 0, 0, 10, -10, 7, -7, 15, -15, 3, -3, 5, -5, -12, 12, 8, -8, 20, -20, 9, -9};
+- Pair: -3 + 3 = 0
+Pair: 5 + -5 = 0
+Pair: -9 + 9 = 0
+Pair: 10 + -10 = 0
+Pair: 15 + -15 = 0
+Pair: -12 + 12 = 0
+Pair: 20 + -20 = 0
+Total pairs: 7
+
+***
+
 - 
