@@ -816,4 +816,19 @@ Total pairs: 4
 
 ***
 
+- revision_100.c: Write a C program that finds all distinct pairs of numbers whose sum is equal to 15.
+- One number must be strictly positive and even, while the other must be strictly negative and odd, regardless of their order.
+- The elements must come from two different indices. Duplicate and reversed pairs must not be displayed.
+- Display each valid pair and the total number of distinct pairs.
+- int numbers[] = {18, -3, -5, 20, 7, 8, 22, -7, -4, 19, 18, -3, 0, 15, -9, 24, 20, -5, 26, -11, 12, 3, -13, 28, -7, 22, 17, -2, 24, -9};
+- Pair: 18 + -3 = 15
+Pair: -5 + 20 = 15
+Pair: 22 + -7 = 15
+Pair: -9 + 24 = 15
+Pair: 26 + -11 = 15
+Pair: -13 + 28 = 15
+Total pairs: 6
+
+***
+
 - 
