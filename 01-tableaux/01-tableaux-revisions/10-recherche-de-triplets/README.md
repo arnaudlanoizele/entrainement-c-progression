@@ -39,3 +39,19 @@ Total triplets: 11
 
 ***
 
+- revision_103.c: Write a C program that finds and displays all distinct triplets whose sum is the smallest possible sum strictly greater than 20.
+- Triplets containing the same values must be counted only once, regardless of their order.
+- int numbers[] = {2, 5, 8, 3, 7, 5, 2, 8, 4, 6, 9, 1, 5, 10};
+- Triplet: 2 + 9 + 10 = 21
+Triplet: 3 + 8 + 10 = 21
+Triplet: 4 + 7 + 10 = 21
+Triplet: 4 + 8 + 9 = 21
+Triplet: 5 + 6 + 10 = 21
+Triplet: 5 + 7 + 9 = 21
+Triplet: 5 + 8 + 8 = 21
+Triplet: 6 + 7 + 8 = 21
+Smallest sum: 21
+Total triplets: 8
+
+***
+
