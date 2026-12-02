@@ -20,4 +20,22 @@ Triplet: 4 + 1 + 10 = 15
 
 ***
 
-- 
+- revision_102.c: Write a C program that finds and displays all distinct triplets whose sum is the largest possible sum strictly below 20.
+- Triplets containing the same values must be counted only once, regardless of their order.
+- int numbers[] = {2, 5, 8, 3, 7, 5, 2, 8, 4, 6, 9, 1, 5, 10};
+- Triplet: 2 + 7 + 10 = 19
+Triplet: 2 + 8 + 9 = 19
+Triplet: 3 + 7 + 9 = 19
+Triplet: 3 + 6 + 10 = 19
+Triplet: 3 + 8 + 8 = 19
+Triplet: 4 + 5 + 10 = 19
+Triplet: 4 + 6 + 9 = 19
+Triplet: 4 + 7 + 8 = 19
+Triplet: 5 + 5 + 9 = 19
+Triplet: 5 + 6 + 8 = 19
+Triplet: 1 + 8 + 10 = 19
+Largest sum: 19
+Total triplets: 11
+
+***
+
