@@ -55,3 +55,17 @@ Total triplets: 8
 
 ***
 
+- revision_104.c: Write a C program that finds and displays all distinct triplets whose sum is closest to 20, regardless of whether the sum is greater or smaller than 20.
+- Triplets whose sum is exactly 20 must be excluded.
+- Triplets containing the same values must be counted only once, regardless of their order.
+- int numbers[] = {2, 5, 8, 3, 7, 5, 2, 8, 4, 6, 9, 1, 5, 10};
+- Triplet: 2 + 8 + 9 = 19
+Triplet: 2 + 9 + 10 = 21
+Triplet: 3 + 8 + 8 = 19
+Triplet: 3 + 8 + 10 = 21
+...
+Minimum distance: 1
+Total triplets: 19
+
+***
+
