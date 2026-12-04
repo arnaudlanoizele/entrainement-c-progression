@@ -85,4 +85,12 @@ Maximum distance: 15
 
 ***
 
+- revision_107.c: Write a C program that finds and displays the number with the second smallest distinct distance from 20, regardless of whether the number is above or below 20.
+- Exclude the number 20 itself.
+- int numbers[] = {12, 27, 8, 24, 17, 30, 20, 19, 35, 14, 21};
+- Second closest number: 17
+Second minimum distance: 3
+
+***
+
 - 
