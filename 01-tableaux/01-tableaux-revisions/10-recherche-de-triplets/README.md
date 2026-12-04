@@ -77,3 +77,12 @@ Minimum distance: 1
 
 ***
 
+- revision_106.c: Write a C program that finds and displays the number with the greatest distance from 20, regardless of whether the number is above or below 20.
+- Exclude the number 20 itself.
+- int numbers[] = {12, 27, 8, 24, 17, 30, 20, 19, 35, 14};
+- Farthest number: 35
+Maximum distance: 15
+
+***
+
+- 
