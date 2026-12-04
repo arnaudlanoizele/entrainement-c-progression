@@ -5,8 +5,8 @@ int main(void)
 	size_t i = 0;
 	int numbers[] = {12, 27, 8, 24, 17, 30, 20, 19, 35, 14, 21};
 	int distance = 0;
-	int closest_number = 0;
 	int distance_min = 0;
+	int closest_number = 0;
 	int found = 0;
 	int second_closest = 0;
 	int second_found = 0;
@@ -16,11 +16,11 @@ int main(void)
 	{
 		if (numbers[i] < 20)
 		{
-			distance = numbers[i] - 20;
+			distance = 20 - numbers[i];
 		}
 		else
 		{
-			distance = 20 - numbers[i];
+			distance = numbers[i] - 20;
 		}
 		if (distance != 0)
 		{
@@ -54,6 +54,6 @@ int main(void)
 	{
 		printf("Second closest number: %d\n", second_closest);
 		printf("Second minimum distance: %d\n", second_distance_min);
-		return (0);
 	}
+	return (0);
 }
