@@ -109,4 +109,15 @@ Third minimum distance: 4
 
 ***
 
--
+- revision_110.c: Write a C program that finds the third farthest number from the target value 20.
+- Exclude numbers equal to the target.
+- The three distances must be distinct.
+- If two numbers have the same distance, keep the first one encountered.
+- Display the third farthest number and its distance from the target.
+- int numbers[] = {12, 27, 8, 24, 17, 30, 20, 19, 35, 14, 21, 5};
+- Third farthest number: 30
+Third maximum distance: 10
+
+***
+
+- 
