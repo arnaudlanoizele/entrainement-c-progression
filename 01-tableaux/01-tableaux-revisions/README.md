@@ -2,7 +2,7 @@
 
 ## Niveau 1/8
 
-100 exercices et 2 variantes, classés par notion algorithmique.
+115 exercices validés et 3 variantes, classés par notion algorithmique.
 
 Chaque section contient les énoncés, les tableaux,
 les résultats attendus et les liens vers les fichiers C.
@@ -1098,15 +1098,25 @@ Total pairs: 6
 
 ---
 
-## Prochaines étapes / Upcoming sections
-
 <details>
 <summary><strong>10 - Recherche de triplets / Triplet search</strong></summary>
 
 - [Dossier des exercices](10-recherche-de-triplets/)
-- Statut : À venir / Coming soon
+- Statut : 🟢 Terminé / Completed
 
 </details>
+
+<details>
+<summary><strong>10bis - Révisions aléatoires / Random revisions</strong></summary>
+
+- [Dossier des exercices](10bis-revisions-aleatoires/)
+- Statut : 🟡 En cours / In progress
+
+</details>
+
+---
+
+## Prochaines étapes / Upcoming sections
 
 <details>
 <summary><strong>11 - Inversion de tableaux / Array reversal</strong></summary>
