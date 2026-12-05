@@ -152,4 +152,35 @@ Number of distinct pairs: 1
 
 ***
 
+- revision_113.c: Write a C program that finds all distinct triplets whose sum is closest to the target value 20, regardless of whether the sum is above or below the target.
+- Exclude triplets whose sum is exactly equal to the target.
+- Find the minimum non-zero distance.
+- Display all distinct triplets matching this minimum distance.
+- Display each triplet only once.
+- int numbers[] = {2, 5, 8, 3, 7, 5, 2, 8, 4, 6, 9, 1, 5, 10};
+- Triplet: 1 + 8 + 10 = 19
+Triplet: 2 + 7 + 10 = 19
+Triplet: 2 + 8 + 9 = 19
+Triplet: 3 + 6 + 10 = 19
+Triplet: 3 + 7 + 9 = 19
+Triplet: 3 + 8 + 8 = 19
+Triplet: 4 + 5 + 10 = 19
+Triplet: 4 + 6 + 9 = 19
+Triplet: 4 + 7 + 8 = 19
+Triplet: 5 + 5 + 9 = 19
+Triplet: 5 + 6 + 8 = 19
+Triplet: 2 + 9 + 10 = 21
+Triplet: 3 + 8 + 10 = 21
+Triplet: 4 + 7 + 10 = 21
+Triplet: 4 + 8 + 9 = 21
+Triplet: 5 + 6 + 10 = 21
+Triplet: 5 + 7 + 9 = 21
+Triplet: 5 + 8 + 8 = 21
+Triplet: 6 + 7 + 8 = 21
+
+Minimum distance: 1
+Number of distinct triplets: 19
+
+***
+
 - 
