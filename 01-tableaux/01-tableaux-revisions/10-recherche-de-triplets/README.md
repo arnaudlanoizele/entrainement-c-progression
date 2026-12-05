@@ -120,4 +120,23 @@ Third maximum distance: 10
 
 ***
 
+- revision_111.c: Write a C program that finds all distinct pairs whose sum is closest to the target value 20, regardless of whether the sum is above or below the target.
+- Exclude pairs whose sum is exactly equal to the target.
+- Find the minimum non-zero distance.
+- Display all distinct pairs matching this minimum distance.
+- Display each pair only once.
+- int numbers[] = {4, 7, 12, 8, 15, 7, 13, 6, 9, 12, 14, 8};
+- Pair: 4 + 15 = 19
+Pair: 7 + 12 = 19
+Pair: 7 + 14 = 21
+Pair: 8 + 13 = 21
+Pair: 6 + 15 = 21
+Pair: 6 + 13 = 19
+Pair: 9 + 12 = 21
+
+Minimum distance: 1
+Number of distinct pairs: 7
+
+***
+
 - 
