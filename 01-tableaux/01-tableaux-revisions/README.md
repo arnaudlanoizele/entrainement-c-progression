@@ -1094,10 +1094,6 @@ Total pairs: 6
 
 </details>
 
-***
-
----
-
 <details>
 <summary><strong>10 - Recherche de triplets / Triplet search</strong></summary>
 
