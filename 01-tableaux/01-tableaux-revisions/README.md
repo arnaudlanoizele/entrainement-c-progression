@@ -1095,7 +1095,7 @@ Total pairs: 6
 </details>
 
 <details>
-<summary><strong>10 - Recherche de triplets / Triplet search</strong></summary>
+<summary><strong>10 - Recherche de triplets (15 fichiers)</strong></summary>
 
 - [Dossier des exercices](10-recherche-de-triplets/)
 - Statut : 🟢 Terminé / Completed
