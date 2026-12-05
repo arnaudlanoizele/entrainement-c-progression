@@ -10,7 +10,7 @@ les résultats attendus et les liens vers les fichiers C.
 ---
 
 <details>
-<summary><strong>Sommes et moyennes (1 fichiers)</strong></summary>
+<summary><strong>01 - Sommes et moyennes (1 fichier)</strong></summary>
 
 ### [revision_40.c](01-sommes-moyennes/revision_40.c)
 
@@ -24,7 +24,7 @@ Values above average: 4
 </details>
 
 <details>
-<summary><strong>Minimum et maximum (1 fichiers)</strong></summary>
+<summary><strong>02 - Minimum et maximum (1 fichier)</strong></summary>
 
 ### [revision_08.c](02-minimum-maximum/revision_08.c)
 
@@ -37,7 +37,7 @@ Write a C program that finds the largest odd number divisible by 3 in an array.
 </details>
 
 <details>
-<summary><strong>Occurrences et doublons (13 fichiers)</strong></summary>
+<summary><strong>03 - Occurrences et doublons (13 fichiers)</strong></summary>
 
 ### [revision_02.c](03-occurrences-doublons/revision_02.c)
 
@@ -144,7 +144,7 @@ Write a C program that counts how many distinct values appear exactly once in an
 </details>
 
 <details>
-<summary><strong>Classement par valeur (16 fichiers)</strong></summary>
+<summary><strong>04 - Classement par valeur (16 fichiers)</strong></summary>
 
 ### [revision_01.c](04-classement-par-valeur/revision_01.c)
 
@@ -282,7 +282,7 @@ Write a C program that finds the third largest distinct odd number in an array.
 </details>
 
 <details>
-<summary><strong>Classement avec occurrences (16 fichiers)</strong></summary>
+<summary><strong>05 - Classement avec occurrences (16 fichiers)</strong></summary>
 
 ### [revision_13.c](05-classement-avec-occurrences/revision_13.c)
 
@@ -452,7 +452,7 @@ Occurrences: 4
 </details>
 
 <details>
-<summary><strong>Classement par fréquence (30 fichiers)</strong></summary>
+<summary><strong>06 - Classement par fréquence (30 fichiers)</strong></summary>
 
 ### [revision_27.c](06-classement-par-frequence/revision_27.c)
 
@@ -782,7 +782,7 @@ Occurrences: 3
 </details>
 
 <details>
-<summary><strong>Suites consécutives (11 fichiers)</strong></summary>
+<summary><strong>07 - Suites consécutives (11 fichiers)</strong></summary>
 
 ### [revision_41.c](07-suites-consecutives/revision_41.c)
 
@@ -884,7 +884,7 @@ Last number: 1
 </details>
 
 <details>
-<summary><strong>Suites alternées (3 fichiers)</strong></summary>
+<summary><strong>08 - Suites alternées (3 fichiers)</strong></summary>
 
 ### [revision_45.c](08-suites-alternees/revision_45.c)
 
@@ -921,7 +921,7 @@ Last number: -2
 </details>
 
 <details>
-<summary><strong>Recherche de paires (11 fichiers)</strong></summary>
+<summary><strong>09 - Recherche de paires (11 fichiers)</strong></summary>
 
 ### [revision_90.c](09-recherche-de-paires/revision_90.c)
 
