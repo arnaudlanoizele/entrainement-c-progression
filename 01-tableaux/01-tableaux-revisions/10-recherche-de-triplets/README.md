@@ -139,4 +139,17 @@ Number of distinct pairs: 7
 
 ***
 
+- revision_112.c: Write a C program that finds all distinct pairs whose sum is farthest from the target value 20, regardless of whether the sum is above or below the target.
+- Exclude pairs whose sum is exactly equal to the target.
+- Find the maximum distance.
+- Display all distinct pairs matching this maximum distance.
+- Display each pair only once
+- int numbers[] = {4, 7, 12, 8, 15, 7, 13, 6, 9, 12, 14, 8};
+- Pair: 4 + 6 = 10
+
+Maximum distance: 10
+Number of distinct pairs: 1
+
+***
+
 - 
