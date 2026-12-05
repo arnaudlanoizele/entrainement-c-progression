@@ -183,4 +183,17 @@ Number of distinct triplets: 19
 
 ***
 
+- revision_114.c: Write a C program that finds all distinct triplets whose sum is farthest from the target value 20, regardless of whether the sum is above or below the target.
+- Exclude triplets whose sum is exactly equal to the target.
+- Find the maximum distance.
+- Display all distinct triplets matching this maximum distance.
+- Display each triplet only once.
+- int numbers[] = {2, 5, 8, 3, 7, 5, 2, 8, 4, 6, 9, 1, 5, 10};
+- Triplet: 1 + 2 + 2 = 5
+
+Maximum distance: 15
+Number of distinct triplets: 1
+
+***
+
 - 
