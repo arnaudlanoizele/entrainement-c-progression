@@ -25,8 +25,10 @@ int main(void)
 				min = numbers[i];
 			}
 			else if (
-				(second_found == 0 || numbers[i] < second_min) &&
-				(numbers[i] != min)
+				(numbers[i] != min) &&
+				(
+					(second_found == 0 || numbers[i] < second_min)
+				)
 			)
 			{
 				second_min = numbers[i];
@@ -41,7 +43,7 @@ int main(void)
 	}
 	else
 	{
-		printf("No enough distinct odd numbers.\n");
+		printf("Not enough distinct odd numbers.\n");
 	}
 	return (0);
 }
