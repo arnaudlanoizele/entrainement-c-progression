@@ -18,4 +18,18 @@
 
 ***
 
+- revision_117.c: Write a program that finds the length of the longest strictly increasing consecutive sequence in an array.
+- int numbers[] = {4, 7, 9, 3, 5, 8, 12, 12, 15, 2, 4, 6, 8, 10, 3};
+- Longest increasing sequence: 5
+
+***
+
+- revision_118.c: Write a program that finds the second most frequent distinct even number in an array.
+- If two numbers have the same frequency, prioritize the smaller number.
+- int numbers[] = {8, 4, 12, 8, 6, 4, 12, 8, 6, 4, 12, 10, 10, 7, 9, 0, 0};
+- Second most frequent even number: 8
+Occurrences: 3
+
+***
+
 - 
