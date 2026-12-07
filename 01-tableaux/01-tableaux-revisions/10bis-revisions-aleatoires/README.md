@@ -57,4 +57,11 @@ Total distinct pairs: 5
 
 ***
 
+- revision_122.c: Write a program that counts the number of distinct values appearing exactly twice in an array.
+- Exclude zero from the result.
+- int numbers[] = {7, -4, 12, 7, 3, -4, 12, 12, 5, 3, 0, 0, -8, 5, 9, -8, 9, 9, 15};
+- Number of distinct values appearing exactly twice: 5
+
+***
+
 - 
