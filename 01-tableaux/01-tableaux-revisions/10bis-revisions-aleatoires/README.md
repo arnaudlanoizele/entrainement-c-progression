@@ -64,4 +64,11 @@ Total distinct pairs: 5
 
 ***
 
+- revision_123.c: Write a program that finds the third smallest distinct number appearing exactly twice in an array.
+- Exclude zero and display a message if fewer than three valid distinct numbers exist.
+- int numbers[] = {12, -8, 4, -3, 12, -8, 7, 4, -3, -12, -12, -12, 0, 0, 7, 15, 15, -5, -5};
+- Third smallest distinct number appearing exactly twice: -3
+
+***
+
 - 
