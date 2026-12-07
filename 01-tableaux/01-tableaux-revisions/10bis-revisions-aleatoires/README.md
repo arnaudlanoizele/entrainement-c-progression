@@ -93,4 +93,17 @@ Occurrences: 1
 
 ***
 
+- revision_126.c: Write a program that finds and displays all distinct pairs whose sum is the largest possible sum strictly below 20.
+- Display each pair only once, regardless of the order of its elements.
+- int numbers[] = {4, 7, 12, 8, 15, 7, 13, 6, 9, 12, 14, 8, 5, 11};
+- Pair: 4 + 15 = 19
+Pair: 7 + 12 = 19
+Pair: 8 + 11 = 19
+Pair: 6 + 13 = 19
+Pair: 5 + 14 = 19
+Maximum sum below 20: 19
+Total distinct pairs: 5
+
+***
+
 - 
