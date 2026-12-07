@@ -85,4 +85,12 @@ Total distinct triplets: 7
 
 ***
 
+- revision_125.c: Write a program that finds the second least frequent distinct odd number in an array.
+- If two numbers have the same frequency, prioritize the smaller value
+- int numbers[] = {7, -3, 5, 9, 7, -3, 11, 5, 7, -5, 9, 13, 5, 4, 4, 0, 0};
+- Second least frequent distinct odd number: 11
+Occurrences: 1
+
+***
+
 - 
