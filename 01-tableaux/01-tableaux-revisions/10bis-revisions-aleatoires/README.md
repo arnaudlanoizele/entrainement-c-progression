@@ -51,3 +51,10 @@ Total distinct pairs: 5
 
 ***
 
+- revision_121.c: Write a program that finds the length of the longest consecutive sequence of alternating even and odd numbers in an array.
+- int numbers[] = {4, 7, 8, 3, 5, 2, 9, 6, 11, 4, 7, 8, 12, 3, 6};
+- Longest alternating sequence: 8
+
+***
+
+- 
