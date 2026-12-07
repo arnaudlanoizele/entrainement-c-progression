@@ -44,4 +44,10 @@ Total distinct pairs: 5
 
 ***
 
-- 
+- revision_120.c: Write a program that finds the third largest distinct number divisible by 3 in an array.
+- Exclude zero and display a message if fewer than three valid distinct numbers exist.
+- int numbers[] = {12, 7, 18, -6, 24, 12, 5, 30, 18, 24, 0, -9, 21, 30, 15};
+- Third largest distinct number divisible by 3: 21
+
+***
+
