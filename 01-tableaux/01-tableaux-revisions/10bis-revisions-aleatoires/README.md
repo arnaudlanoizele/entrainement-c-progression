@@ -106,4 +106,10 @@ Total distinct pairs: 5
 
 ***
 
+- revision_127.c: Write a program that finds the length of the longest strictly decreasing consecutive sequence in an array.
+- int numbers[] = {15, 12, 8, 8, 14, 10, 7, 3, 0, -4, 9, 6, 2, -1, -3};
+- Longest decreasing sequence: 6
+
+***
+
 - 
