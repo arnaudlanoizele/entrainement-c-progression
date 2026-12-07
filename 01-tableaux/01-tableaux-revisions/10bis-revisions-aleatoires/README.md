@@ -32,4 +32,16 @@ Occurrences: 3
 
 ***
 
+- revision_119.c: Write a program that finds and displays all distinct pairs of numbers whose sum is equal to 15.
+- Display each pair only once, regardless of the order of its elements.
+- int numbers[] = {4, 7, 11, 8, 3, 12, 7, 5, 10, 4, 8, 6, 9};
+- Pair: 4 + 11 = 15
+Pair: 7 + 8 = 15
+Pair: 3 + 12 = 15
+Pair: 5 + 10 = 15
+Pair: 6 + 9 = 15
+Total distinct pairs: 5
+
+***
+
 - 
