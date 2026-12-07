@@ -71,4 +71,18 @@ Total distinct pairs: 5
 
 ***
 
+- revision_124.c: Write a program that finds and displays all distinct triplets of numbers whose sum is equal to 18.
+- Display each triplet only once, regardless of the order of its elements.
+- int numbers[] = {4, 6, 8, 3, 9, 6, 4, 12, 8, 5, 7, 10};
+- Triplet: 4 + 6 + 8 = 18
+Triplet: 4 + 4 + 10 = 18
+Triplet: 4 + 5 + 9 = 18
+Triplet: 3 + 6 + 9 = 18
+Triplet: 3 + 5 + 10 = 18
+Triplet: 3 + 7 + 8 = 18
+Triplet: 5 + 6 + 7 = 18
+Total distinct triplets: 7
+
+***
+
 - 
