@@ -112,4 +112,12 @@ Total distinct pairs: 5
 
 ***
 
+- revision_128.c: Write a program that finds the number with the third smallest distinct distance from 20.
+- Exclude numbers equal to 20. If two numbers have the same distance, keep the first one encountered..
+- int numbers[] = {32, 15, 8, 24, 19, 27, 20, 17, 21, 16, 23, 35, 18, 22};
+- Third closest number to 20: 17
+Distance: 3
+
+***
+
 - 
