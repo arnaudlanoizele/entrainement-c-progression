@@ -120,4 +120,11 @@ Distance: 3
 
 ***
 
+- revision_129.c: Write a C program that finds the third farthest number from 20, considering only distinct distances and excluding 20 itself.
+- int numbers[] = {12, 35, 8, 24, 19, 32, 20, 5, 21, 16, 23, 38, 18, 22};
+- Third farthest number from 20: 8
+Distance: 12
+
+***
+
 - 
