@@ -141,4 +141,11 @@ Distance: 15
 
 ***
 
+- revision_132.c: Write a C program that finds the third least frequent distinct even number, excluding zero. If two numbers have the same frequency, prioritize the smaller number.
+- int numbers[] = {8, -4, 12, 6, 8, -4, 10, 12, 8, 6, 14, -2, 12, 10, 0, 0, 7, -4, 16, 5};
+- Third least frequent even number: 16
+Occurrences: 1
+
+***
+
 - 
