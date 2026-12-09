@@ -148,4 +148,10 @@ Occurrences: 1
 
 ***
 
+- revision_133.c: Write a C program that finds the third largest distinct negative even number in an array.
+- int numbers[] = {-8, 4, -2, -12, -6, -2, 0, -4, -9, -6, 8, -4, -14, -8, -10};
+- Third largest distinct negative even number: -6
+
+***
+
 - 
