@@ -134,4 +134,11 @@ Distance: 2
 
 ***
 
+- revision_131.c: Write a C program that finds the third farthest distinct number from 20, excluding 20 itself. If two numbers have the same distance, prioritize the smaller number.
+- int numbers[] = {32, 8, 35, 12, 5, 28, 20, 38, 2, 35, 8, 24, 5, 17};
+- Third farthest number from 20: 5
+Distance: 15
+
+***
+
 - 
