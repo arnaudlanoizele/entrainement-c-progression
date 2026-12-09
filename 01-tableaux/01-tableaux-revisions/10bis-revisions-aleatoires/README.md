@@ -127,4 +127,11 @@ Distance: 12
 
 ***
 
+- revision_130.c: Write a C program that finds the third closest distinct number to 20, excluding 20 itself. If two numbers have the same distance, prioritize the smaller number.
+- int numbers[] = {24, 21, 18, 19, 22, 17, 20, 21, 23, 19, 16, 25, 18};
+- Third closest number to 20: 18
+Distance: 2
+
+***
+
 - 
