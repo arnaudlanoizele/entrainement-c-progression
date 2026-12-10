@@ -202,4 +202,32 @@ Occurrences: 3
 
 ***
 
+- revision_141.c: Write a C program that finds the third smallest distinct negative number appearing at most twice in an array.
+- int numbers[] = {-8, -15, -4, -12, -8, -20, -15, -6, -12, -20, -3, -20, -10, -6, -4, -18, 0, 8, -3, -2};
+- Third smallest distinct negative number: -12
+Occurrences: 2
+
+***
+
+- revision_142.c: Write a C program that finds the third closest distinct even number to 20, excluding 20 itself. If two numbers have the same distance, prioritize the larger number.
+- int numbers[] = {28, 16, 22, 19, 24, 18, 20, 22, 21, 14, 26, 18, 16, 24, 30, 17, 12, 0};
+- Third closest distinct even number: 24
+Distance: 4
+
+***
+
+- revision_143.c: Write a program that finds the third smallest distinct odd number appearing exactly twice in an array.
+- int numbers[] = {-9, 5, -3, 7, -9, 3, -7, 5, -3, 11, -7, 3, -5, -5, 7, 7, 0, 4, 4, -11, -11, -11};
+- Third smallest distinct odd number: -5
+Occurrences: 2
+
+***
+
+- revision_144.c: Write a program that finds the triplet whose sum is the largest strictly below 25.
+- int numbers[] = {4, 12, 7, 18, 3, 9, 15, 6, 11, 2, 8};
+- Maximum sum strictly below 25: 24
+Affiche également les trois nombres du triplet trouvé. Si plusieurs triplets donnent cette somme, conserve le premier rencontré.
+
+***
+
 - 
