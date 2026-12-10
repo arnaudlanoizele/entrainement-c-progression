@@ -154,4 +154,10 @@ Occurrences: 1
 
 ***
 
-- 
+- revision_134.c: Write a C program that finds the second closest distinct number to 20, excluding 20 itself. If two numbers have the same distance, prioritize the smaller number.
+- int numbers[] = {27, 16, 22, 19, 24, 21, 18, 20, 19, 15, 23, 21, 18, 30};
+- Second closest number: 21
+Distance: 1
+
+***
+
