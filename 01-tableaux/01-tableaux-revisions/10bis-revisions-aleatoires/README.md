@@ -175,4 +175,31 @@ Occurrences: 1
 
 ***
 
+- revision_137.c: Write a C program that finds the second smallest distinct positive number appearing exactly twice in an array.
+- int numbers[] = {12, 4, -3, 8, 12, 6, 4, 15, 8, 6, 3, 15, 3, 3, -3, 0, 0, 10, 10, 20};
+- Second smallest positive number appearing exactly twice: 6
+
+***
+
+- revision_138.c: Write a C program that finds the third farthest distinct number from 20, excluding 20 itself. If two numbers have the same distance, prioritize the smaller number.
+- int numbers[] = {32, 5, 28, 38, 12, 35, 2, 20, 5, 17, 38, 8, 24, 35, 2, 15, 30, 8};
+- Third farthest number: 5
+Distance: 15
+
+***
+
+- revision_139.c: Write a C program that finds the third largest distinct even number appearing between two and four times inclusive, excluding zero.
+- int numbers[] = {18, 12, 24, 8, 18, 30, 12, 24, 18, 8, 30, 24, 18, 16, 24, 30, 24, 16, 0, 0, -4, -4, 7, 7, 20};
+- Third largest distinct even number: 16
+Occurrences: 2
+
+***
+
+- revision_140.c: Write a C program that finds the second most frequent distinct positive even number in an array. If two numbers have the same frequency, prioritize the larger number.
+- int numbers[] = {8, 12, 4, 8, 16, 12, 4, 8, 16, 12, 6, 8, 16, 4, 6, 0, 0, -8, -8, 7, 7, 7, 7, 7, 20};
+- Second most frequent positive even number: 16
+Occurrences: 3
+
+***
+
 - 
