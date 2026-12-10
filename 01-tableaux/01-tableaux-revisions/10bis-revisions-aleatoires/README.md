@@ -161,3 +161,18 @@ Distance: 1
 
 ***
 
+- revision_135.c: Write a C program that finds the third most frequent distinct negative number in an array. If two numbers have the same frequency, prioritize the smaller number.
+- int numbers[] = {-4, -7, -2, -4, -9, -7, -4, -2, -9, -5, -7, -4, -5, -12, -2, 0, 8, -9, -7, -4};
+- Third most frequent negative number: -9
+Occurrences: 3
+
+***
+
+- revision_136.c: Write a C program that finds the third least frequent distinct odd number in an array. If two numbers have the same frequency, prioritize the larger number.
+- int numbers[] = {7, -3, 5, 9, 7, -5, 3, 5, -3, 11, 9, 7, -7, 3, 5, 0, 8, -3, 9, 13};
+- Third least frequent odd number: -5
+Occurrences: 1
+
+***
+
+- 
