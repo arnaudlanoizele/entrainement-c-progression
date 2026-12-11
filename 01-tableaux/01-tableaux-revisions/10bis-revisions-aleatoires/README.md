@@ -230,4 +230,20 @@ Affiche également les trois nombres du triplet trouvé. Si plusieurs triplets d
 
 ***
 
+- revision_145.c: Write a program that finds the third most frequent distinct positive odd number in an array.
+- If two numbers have the same frequency, prioritize the smaller number.
+- int numbers[] = {7, 3, 9, 5, 7, 3, 11, 9, 7, 5, 3, 9, 7, 11, 5, 13, -3, -3, -3, 8, 8, 8, 8, 8, 0, 3, 7};
+- Third most frequent distinct positive odd number: 5
+Occurrences: 3
+
+***
+
+- revision_146.c: Write a program that finds the second farthest distinct negative number from -10 in an array.
+- Exclude -10 itself. If two numbers have the same distance, prioritize the larger number.
+- int numbers[] = {-4, -18, -2, -15, -10, -6, -20, -18, -3, -12, -2, 0, 8, -16, -20, -8, -5, -14};
+- Second farthest distinct negative number: -2
+Distance: 8
+
+***
+
 - 
