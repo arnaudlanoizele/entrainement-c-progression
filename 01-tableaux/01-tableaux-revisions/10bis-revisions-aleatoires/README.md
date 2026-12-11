@@ -246,4 +246,35 @@ Distance: 8
 
 ***
 
+- revision_147.c: Write a program that finds the third largest distinct positive number that is a multiple of 3 and appears at most twice in an array.
+- int numbers[] = {18, 9, 24, 12, 30, 18, 6, 24, 15, 30, 9, 36, 36, 36, 21, 12, 15, 0, -27, -27, 8, 21, 33, 33, 33};
+- Third largest distinct positive multiple of 3: 21
+Occurrences: 2
+
+***
+
+- revision_148.c: Write a program that finds the third closest distinct positive number to 30 in an array.
+- Exclude 30 itself. If two numbers have the same distance, prioritize the smaller number.
+- int numbers[] = {42, 25, 32, 29, 18, 31, 30, 28, 35, 29, 32, 26, 34, 31, 0, -5, 28, 45, 27, 33};
+- Third closest distinct positive number: 28
+Distance: 2
+
+***
+
+- revision_149.c: Write a program that finds the second least frequent distinct negative even number in an array.
+- If two numbers have the same frequency, prioritize the larger number.
+- int numbers[] = {-4, -8, -2, -12, -4, -6, -8, -10, -4, -14, -6, -8, -12, -16, -2, -4, 0, 6, -3, -10, -3};
+- Second least frequent distinct negative even number: -16
+Occurrences: 1
+
+***
+
+- revision_150.c: Write a program that finds the triplet whose sum is the smallest strictly above 30.
+- The three numbers must come from three different indices. If several triplets have the same optimal sum, keep the first one encountered.
+- int numbers[] = {5, 14, 8, 21, 3, 12, 17, 6, 9, 2, 15, 11};
+- Minimum sum strictly above 30: 31
+Triplet: 5 + 14 + 12 = 31
+
+***
+
 - 
