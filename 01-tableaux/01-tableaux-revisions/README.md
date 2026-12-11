@@ -1100,12 +1100,19 @@ Total pairs: 6
 - [Dossier des exercices](10-recherche-de-triplets/)
 - Statut : 🟢 Terminé / Completed
 
-</details>
-
 <details>
 <summary><strong>10bis - Révisions aléatoires / Random revisions</strong></summary>
 
 - [Dossier des exercices](10bis-revisions-aleatoires/)
+- Statut : ⏸️ En pause / Paused
+- Reprise prévue à partir de l'exercice 154.
+
+</details>
+
+<details>
+<summary><strong>10ter - Approfondissement algorithmique / Algorithmic improvement</strong></summary>
+
+- [Dossier des exercices](10ter-approfondissement-algorithmique/)
 - Statut : 🟡 En cours / In progress
 
 </details>
