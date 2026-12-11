@@ -1100,6 +1100,8 @@ Total pairs: 6
 - [Dossier des exercices](10-recherche-de-triplets/)
 - Statut : 🟢 Terminé / Completed
 
+</details>
+
 <details>
 <summary><strong>10bis - Révisions aléatoires / Random revisions</strong></summary>
 
