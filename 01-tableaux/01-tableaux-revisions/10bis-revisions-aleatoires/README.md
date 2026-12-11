@@ -277,4 +277,35 @@ Triplet: 5 + 14 + 12 = 31
 
 ***
 
+- revision_151.c: Write a program that finds the third smallest distinct negative number appearing between two and four times inclusive in an array.
+- int numbers[] = {-12, -8, -20, -4, -15, -12, -8, -20, -15, -6, -12, -20, -25, -25, -25, -25, -25, -8, -6, -3, 0, 12, -4, -10};
+- Third smallest distinct negative number: -12
+Occurrences: 3
+
+***
+
+- revision_152.c: Write a program that finds the third least frequent distinct positive even number in an array.
+- If two numbers have the same frequency, prioritize the smaller number.
+- int numbers[] = {8, 12, 4, 8, 16, 12, 6, 4, 8, 20, 12, 10, 6, 8, 14, 4, 16, 0, -2, -2, 7, 7, 22};
+- Third least frequent distinct positive even number: 20
+Occurrences: 1
+
+***
+
+- revision_153.c: Write a program that finds the third farthest distinct odd number from 15 in an array.
+- Exclude 15 itself. If two numbers have the same distance, prioritize the larger number.
+- int numbers[] = {7, 31, -5, 23, 15, 3, 35, -3, 27, 31, -5, 8, 33, 19, -1, 35, 0, 11, 33, 21};
+- Third farthest distinct odd number: 33
+Distance: 18
+
+***
+
+- revision_154.c: Write a program that finds the longest strictly increasing consecutive sequence in an array.
+- If two sequences have the same length, keep the first one encountered.
+- int numbers[] = {4, 7, 9, 2, 5, 8, 12, 15, 3, 6, 6, 9, 11, 14, 1, 4, 7, 10, 13, 2};
+- Longest increasing sequence: 2 5 8 12 15
+Length: 5
+
+***
+
 - 
