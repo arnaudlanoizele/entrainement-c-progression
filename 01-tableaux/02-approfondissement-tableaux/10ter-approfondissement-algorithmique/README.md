@@ -79,3 +79,7 @@ des notions algorithmiques.
 
 Une fois ce chapitre assimilé, les révisions aléatoires
 du chapitre 10bis reprendront à partir de l'exercice 154.
+
+***
+
+- 
