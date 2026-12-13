@@ -162,4 +162,22 @@ Average: 14.40
 
 ***
 
+- exercice_13.c: Find and display the longest strictly increasing consecutive sequence of positive numbers in an array, its length, the sum of its elements and their average.
+- int numbers[] = {-8, -4, 0, 3, 7, 12, 16, 21, -2, 2, 5, 9, 14, 18, 0, 4, 8, 8, 12, 15, -3};
+- Longest increasing positive sequence: 3 7 12 16 21
+Length: 5
+Sum: 59
+Average: 11.80
+
+***
+
+- exercice_14.c: Find and display the longest strictly decreasing consecutive sequence of negative numbers in an array, its length, the sum of its elements and their average.
+- int numbers[] = {8, 4, 0, -2, -5, -9, -14, -20, 3, -1, -4, -8, -12, -18, 0, -3, -6, -6, -10, -15, 7};
+- Longest decreasing negative sequence: -2 -5 -9 -14 -20
+Length: 5
+Sum: -50
+Average: -10.00
+
+***
+
 - 
