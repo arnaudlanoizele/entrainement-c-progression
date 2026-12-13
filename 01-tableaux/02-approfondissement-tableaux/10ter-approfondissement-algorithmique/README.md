@@ -195,4 +195,14 @@ Average: 10.50
 
 ***
 
+- exercice_17.c: Find and display the longest strictly decreasing consecutive sequence of negative odd numbers in an array, its length, sum and average. Handle all edge cases.
+- int numbers[] = {-3, -7, -11, -15, -21, -25, 4, -1, -5, -9, -13, -17, 0, -3, -7, -7, -11, -15, -19, 8};
+- Longest decreasing sequence of negative odd numbers: -3 -7 -11 -15 -21 -25
+Length: 6
+Sum: -82
+Average: -13.67
+No valid sequence found.
+
+***
+
 - 
