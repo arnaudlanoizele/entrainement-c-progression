@@ -180,4 +180,19 @@ Average: -10.00
 
 ***
 
+- exercice_15.c: Find and display the longest strictly increasing consecutive sequence of positive numbers in an array, its length, sum and average. If no valid sequence exists, display an appropriate message.
+- int numbers[] = {-8, -4, 0, -12, -9, -5, -2, 0, -15, -10, -3};
+- No positive sequence found.
+
+***
+
+- exercice_16.c: Find and display the longest strictly increasing consecutive sequence of positive numbers in an array, its length, sum and average. Handle the case where the first element is already positive.
+- int numbers[] = {2, 5, 8, 12, 16, 20, -3, 4, 7, 11, 15, 19, 0, 3, 6, 6, 9, 14, -5};
+- Longest increasing positive sequence: 2 5 8 12 16 20
+Length: 6
+Sum: 63
+Average: 10.50
+
+***
+
 - 
