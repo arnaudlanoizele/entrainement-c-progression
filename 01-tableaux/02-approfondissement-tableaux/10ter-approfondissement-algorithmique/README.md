@@ -82,4 +82,18 @@ du chapitre 10bis reprendront à partir de l'exercice 154.
 
 ***
 
+- exercice_02.c: Find and display the longest strictly decreasing consecutive sequence in an array, and its length.
+- int numbers[] = {18, 15, 12, 20, 17, 14, 9, 5, 16, 13, 13, 10, 7, 4, 25, 21, 18, 11, 6, 8};
+- Longest decreasing sequence: 20 17 14 9 5
+Length: 5
+
+***
+
+- exercice_03.c: Find and display the longest consecutive sequence of identical numbers in an array, and its length.
+- int numbers[] = {4, 4, 7, 7, 7, 2, 5, 5, 5, 5, 8, 8, 3, 3, 3, 3, 9, 9, 1, 1};
+- Longest constant sequence: 5 5 5 5
+Length: 4
+
+***
+
 - 
