@@ -103,4 +103,32 @@ Length: 4
 
 ***
 
+- exercice_05.c: Find and display the longest strictly decreasing consecutive sequence of negative numbers in an array, and its length.
+- int numbers[] = {8, 5, 0, -2, -5, -8, -12, 4, -1, -3, -6, -9, 0, -4, -7, -7, -10, -15, 3, -2};
+- Longest decreasing negative sequence: -2 -5 -8 -12
+Length: 4
+
+***
+
+- exercice_06.c: Find and display the longest strictly increasing consecutive sequence of even numbers in an array, and its length.
+- int numbers[] = {7, -8, -4, 0, 4, 8, 3, 2, 6, 10, 14, 18, 5, -6, -2, 2, 2, 4, 6, 9};
+- Longest increasing even sequence: -8 -4 0 4 8
+Length: 5
+
+***
+
+- exercice_07.c: Find and display the longest strictly decreasing consecutive sequence of odd numbers in an array, and its length.
+- int numbers[] = {8, 15, 11, 7, 3, -1, 4, 9, 5, 1, -3, -7, 0, 13, 9, 9, 5, 1, -5, 6};
+- Longest decreasing odd sequence: 15 11 7 3 -1
+Length: 5
+
+***
+
+- exercice_08.c: Find and display the longest strictly increasing consecutive sequence of multiples of 3 in an array, and its length.
+- int numbers[] = {7, -9, -6, -3, 0, 3, 6, 8, 3, 9, 12, 15, 18, 21, 4, -12, -9, -9, -6, 0, 5};
+- Longest increasing sequence of multiples of 3: -9 -6 -3 0 3 6
+Length: 6
+
+***
+
 - 
