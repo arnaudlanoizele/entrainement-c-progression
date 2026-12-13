@@ -153,4 +153,13 @@ Sum: 42
 
 ***
 
+- exercice_12.c: Find and display the longest strictly decreasing consecutive sequence in an array, its length, the sum of its elements and their average.
+- int numbers[] = {18, 14, 9, 25, 20, 15, 8, 4, 30, 24, 18, 12, 6, 9, 7, 5, 5, 2, -3};
+- Longest decreasing sequence: 25 20 15 8 4
+Length: 5
+Sum: 72
+Average: 14.40
+
+***
+
 - 
