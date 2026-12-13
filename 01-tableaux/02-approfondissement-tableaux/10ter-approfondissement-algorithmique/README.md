@@ -131,4 +131,18 @@ Length: 6
 
 ***
 
+- exercice_09.c: Find and display the longest strictly decreasing consecutive sequence of positive multiples of 5 in an array, and its length.
+- int numbers[] = {-5, 40, 35, 25, 15, 5, 0, 30, 25, 20, 10, 5, -5, -10, -15, 7, 50, 40, 40, 30, 20, 10};
+- Longest decreasing sequence of positive multiples of 5: 40 35 25 15 5
+Length: 5
+
+***
+
+- exercice_10.c: Find and display the longest strictly increasing consecutive sequence of negative even numbers in an array, and its length.
+- int numbers[] = {7, -20, -16, -12, -8, -2, 0, -18, -14, -10, -6, -4, 3, -24, -20, -20, -16, -12, -8, -4, 2};
+- Longest increasing sequence of negative even numbers: -20 -16 -12 -8 -2
+Length: 5
+
+***
+
 - 
