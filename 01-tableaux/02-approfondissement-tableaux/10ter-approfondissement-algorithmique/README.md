@@ -96,4 +96,11 @@ Length: 4
 
 ***
 
+- exercice_04.c: Find and display the longest strictly increasing consecutive sequence of positive numbers in an array, and its length.
+- int numbers[] = {-8, -5, -2, 0, 3, 6, 9, 12, -4, -1, 2, 5, 8, 11, 0, 4, 7, 7, 10, 15};
+- Longest increasing positive sequence: 3 6 9 12
+Length: 4
+
+***
+
 - 
