@@ -145,4 +145,12 @@ Length: 5
 
 ***
 
+- exercice_11.c: Find and display the longest strictly increasing consecutive sequence in an array, its length and the sum of its elements.
+- int numbers[] = {4, 7, 9, 2, 5, 8, 12, 15, 3, 6, 9, 11, 14, 1, 4, 7, 10, 2};
+- Longest increasing sequence: 2 5 8 12 15
+Length: 5
+Sum: 42
+
+***
+
 - 
