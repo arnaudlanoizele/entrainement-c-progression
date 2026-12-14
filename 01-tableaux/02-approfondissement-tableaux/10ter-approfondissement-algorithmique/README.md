@@ -205,4 +205,13 @@ No valid sequence found.
 
 ***
 
+- exercice_18.c: Find and display the longest strictly increasing consecutive sequence in an array. If several sequences have the same maximum length, select the one with the greatest sum.
+- int numbers[] = {2, 5, 8, 12, 16, 3, 7, 11, 15, 20, -4, -1, 2, 6, 9, 10, 14, 18, 22, 26, 5, 8, 12};
+- Longest increasing sequence: -4 -1 2 6 9 10 14 18 22 26
+Length: 10
+Sum: 102
+Average: 10.20
+
+***
+
 - 
