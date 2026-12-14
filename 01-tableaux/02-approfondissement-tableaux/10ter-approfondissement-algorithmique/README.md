@@ -214,4 +214,23 @@ Average: 10.20
 
 ***
 
+- exercice_19.c: Find and display the longest strictly decreasing consecutive sequence in an array. If several sequences have the same maximum length, select the one with the smallest sum.
+- int numbers[] = {20, 15, 10, 5, 0, 12, 8, 4, -2, -6, 3, -1, -5, -9, -14, 8, 4, 4, -2, -7, -12};
+- Longest decreasing sequence: 3 -1 -5 -9 -14
+Length: 5
+Sum: -26
+Average: -5.20
+
+***
+
+- exercice_20.c: Find and display the longest strictly increasing consecutive sequence of positive numbers in an array. If several sequences have the same maximum length, select the one with the greatest sum.
+- int numbers[] = {2, 5, 8, 12, 16, -3, 4, 9, 15, 21, 28, 0, 3, 7, 11, 18, 24, -5, 6, 12, 12, 19, 25};
+- Longest increasing positive sequence: 4 9 15 21 28
+Length: 5
+Sum: 77
+Average: 15.40
+- No valid sequence found.
+
+***
+
 - 
