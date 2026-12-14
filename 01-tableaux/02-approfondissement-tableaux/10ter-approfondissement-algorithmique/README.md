@@ -233,4 +233,14 @@ Average: 15.40
 
 ***
 
+- exercice_21.c: Find and display the longest strictly decreasing consecutive sequence of negative numbers in an array. If several sequences have the same maximum length, select the one with the smallest sum.
+- int numbers[] = {-2, -5, -8, -12, -16, 4, -3, -7, -11, -18, -24, 0, -4, -9, -15, -21, -30, 8, -2, -6, -6, -10, -14};
+- Longest decreasing negative sequence: -4 -9 -15 -21 -30
+Length: 5
+Sum: -79
+Average: -15.80
+- No valid sequence found.
+
+***
+
 - 
