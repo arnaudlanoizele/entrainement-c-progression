@@ -12,7 +12,7 @@ int main(void)
   int sum_max = 0;
   double average = 0;
 
-  if (numbers[i] > 0)
+  if (numbers[0] > 0)
   {
     length = 1;
     length_max = 1;
@@ -21,7 +21,7 @@ int main(void)
   }
   while (i < sizeof(numbers) / sizeof(numbers[0]))
   {
-    if (numbers[0] > 0)
+    if (numbers[i] > 0)
     {
       if (numbers[i - 1] > 0 && numbers[i] > numbers[i - 1])
       {
@@ -38,6 +38,7 @@ int main(void)
     else
     {
       length = 0;
+      sum = 0;
     }
     if (
       (length > length_max) ||

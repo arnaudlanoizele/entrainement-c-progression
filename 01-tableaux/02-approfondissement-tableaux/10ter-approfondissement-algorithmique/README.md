@@ -243,4 +243,24 @@ Average: -15.80
 
 ***
 
+- exercice_22.c: Find and display the longest strictly increasing contiguous sequence of even numbers in an array. If several sequences have the same maximum length, select the one with the greatest sum.
+- int numbers[] = {-8, -4, 0, 4, 8, 3, 2, 6, 10, 14, 18, 5, 4, 8, 12, 16, 20, 7, 6, 10, 10, 14, 22};
+- Longest increasing even sequence: 4 8 12 16 20
+Length: 5
+Sum: 60
+Average: 12.00
+No valid sequence found.
+
+***
+
+- exercice_23.c: Find and display the longest strictly decreasing contiguous sequence of odd numbers in an array. If several sequences have the same maximum length, select the one with the smallest sum.
+- int numbers[] = {18, 15, 11, 7, 3, -1, 4, 9, 5, 1, -3, -7, 0, 3, -1, -5, -9, -13, 8, 7, 3, 3, -1, -5};
+- Longest decreasing odd sequence: 3 -1 -5 -9 -13
+Length: 5
+Sum: -25
+Average: -5.00
+- No valid sequence found.
+
+***
+
 - 
