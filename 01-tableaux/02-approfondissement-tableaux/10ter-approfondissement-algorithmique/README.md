@@ -263,4 +263,20 @@ Average: -5.00
 
 ***
 
+- exercice_24.c: Find and display the longest contiguous sequence of alternating even and odd numbers in an array, and its length.
+- If several sequences have the same maximum length, select the first one encountered.
+- int numbers[] = {4, 7, 8, 3, 5, 2, 9, 6, 11, 4, 13, 8, 10, 3, 6, 5, 12, 7, 14, 9, 9, 2};
+- Longest alternating sequence: 5 2 9 6 11 4 13 8
+Length: 8
+
+***
+
+- exercice_25.c: Find and display the longest contiguous sequence of alternating positive and negative numbers in an array, and its length.
+- If several sequences have the same maximum length, select the first one encountered. Zero interrupts the sequence.
+- int numbers[] = {4, -7, 8, -3, -5, 2, -9, 6, -11, 4, -13, 8, 0, -3, 6, -5, 12, -7, 14, 14, -9, 2};
+- Longest alternating positive and negative sequence: -5 2 -9 6 -11 4 -13 8
+Length: 8
+
+***
+
 - 
