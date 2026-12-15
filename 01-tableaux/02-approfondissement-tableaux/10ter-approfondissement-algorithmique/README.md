@@ -279,4 +279,14 @@ Length: 8
 
 ***
 
+- exercice_26.c: Find and display the longest contiguous sequence of alternating even and odd numbers in an array, its length, its sum and its average.
+ - If several sequences have the same maximum length, select the one with the greatest sum. If both length and sum are equal, select the first sequence encountered.
+ - int numbers[] = {-4, 3, 6, 9, 8, 8, 5, 12, 7, 14, 14, 9, 16, 11, 18, 18, 3, 6, 6, 5};
+ - Longest alternating sequence: 14 9 16 11 18
+Length: 5
+Sum: 68
+Average: 13.60
+
+***
+
 - 
