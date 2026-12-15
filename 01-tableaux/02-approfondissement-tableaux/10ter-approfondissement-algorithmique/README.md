@@ -289,4 +289,22 @@ Average: 13.60
 
 ***
 
+- exercice_27.c: Find and display the longest contiguous sequence of alternating positive and negative numbers in an array, its length, its sum and its average.
+- If several sequences have the same maximum length, select the one with the smallest sum. If both length and sum are equal, select the first sequence encountered.
+- int numbers[] = {0, 4, -7, 8, -3, 6, 0, -12, 3, -8, 5, -10, 0, -15, 4, -9, 2, -11, -6, 8, -4, 0};
+- Longest alternating positive and negative sequence: -15 4 -9 2 -11
+Length: 5
+Sum: -29
+Average: -5.80
+
+***
+
+- exercice_28.c: Find and display the longest contiguous sequence of alternating strictly increasing and strictly decreasing values in an array, and its length.
+- If several sequences have the same maximum length, select the first one encountered.
+- int numbers[] = {4, 8, 3, 9, 12, 5, 11, 2, 14, 6, 18, 18, 7, 15, 4, 13, 2, 16, 20, 8};
+- Longest zigzag sequence: 12 5 11 2 14 6 18
+Length: 7
+
+***
+
 - 
