@@ -317,4 +317,14 @@ Average: 18.67
 
 ***
 
+- exercice_30.c: Find and display the longest contiguous zigzag sequence in an array, its length, its sum and its average.
+- If several sequences have the same maximum length, select the one with the smallest sum. If both length and sum are equal, select the first sequence encountered.
+- int numbers[] = {4, 4, -3, 8, -5, 6, -7, -7, -12, -4, -15, -6, -18, -18, -20, -8, -24, -10, -28, -28, 0, -5, 3};
+- Longest zigzag sequence: -18 -20 -8 -24 -10 -28
+Length: 6
+Sum: -108
+Average: -18.00
+
+***
+
 - 
