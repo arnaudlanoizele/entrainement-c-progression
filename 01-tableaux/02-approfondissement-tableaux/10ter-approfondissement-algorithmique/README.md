@@ -425,4 +425,17 @@ Average: -12.00
 
 ***
 
+- exercice_39.c: Find and display the contiguous sequence of exactly three even elements with the greatest sum in an array.
+- Display the sequence, its starting index, its length, its sum and its average.
+- If several sequences have the same sum, select the first one encountered.
+- If no valid sequence exists, display an appropriate message.
+- int numbers[] = {7, -8, -4, 0, 5, 12, 8, 6, 3, 14, 10, 2, -5, 16, 4, 6, 9, -2, 8, 10};
+- Sequence with the greatest sum: 12 8 6
+Starting index: 5
+Length: 3
+Sum: 26
+Average: 8.67
+
+***
+
 - 
