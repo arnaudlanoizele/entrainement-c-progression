@@ -438,4 +438,17 @@ Average: 8.67
 
 ***
 
+- exercice_40.c: Find and display the contiguous sequence of exactly three odd elements with the smallest sum in an array.
+- Display the sequence, its starting index, its length, its sum and its average.
+- If several sequences have the same sum, select the first one encountered.
+- If no valid sequence exists, display an appropriate message.
+- int numbers[] = {-11, -7, -9, 4, -5, -3, -7, 0, 9, 5, 3, -2, -13, -9, -5, 8, -7, -11, -3, 6};
+- Sequence with the smallest sum: -11 -7 -9
+Starting index: 0
+Length: 3
+Sum: -27
+Average: -9.00
+
+***
+
 - 
