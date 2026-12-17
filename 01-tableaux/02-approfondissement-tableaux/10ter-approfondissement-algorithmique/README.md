@@ -339,4 +339,52 @@ Average: 9.00
 
 ***
 
+- exercice_32.c: Find and display the contiguous sequence of exactly three elements with the smallest sum in an array.
+- Display the sequence, its starting index, its length, its sum and its average.
+- If several sequences have the same sum, select the first one encountered.
+- int numbers[] = {8, -4, 3, -7, -12, -5, 6, -9, -8, -7, 4, -15, 2, -6, -10, 5, 9};
+- Sequence with the smallest sum: -7 -12 -5
+Starting index: 3
+Length: 3
+Sum: -24
+Average: -8.00
+
+***
+
+- exercice_33.c: Find and display the contiguous sequence of exactly four elements with the greatest sum in an array.
+- Display the sequence, its starting index, its length, its sum and its average.
+- If several sequences have the same sum, select the first one encountered.
+- int numbers[] = {5, -3, 8, 2, -6, 12, 9, 7, 4, -8, 15, 3, 6, -2, 10, 11, 5, 6, -4, 8};
+- Sequence with the greatest sum: 12 9 7 4
+Starting index: 5
+Length: 4
+Sum: 32
+Average: 8.00
+
+***
+
+- exercice_34.c: Find and display the contiguous sequence of exactly four elements with the smallest sum in an array.
+- Display the sequence, its starting index, its length, its sum and its average.
+- If several sequences have the same sum, select the first one encountered.
+- int numbers[] = {7, -3, 5, -8, -12, -6, -4, 9, -5, -10, -8, -7, 6, -2, -9, -4, 3, 8, -5, 2};
+- Sequence with the smallest sum: -8 -12 -6 -4
+Starting index: 8
+Length: 4
+Sum: -30
+Average: -7.50
+
+***
+
+- exercice_35.c: Find and display the contiguous sequence of exactly five elements with the greatest sum in an array.
+- Display the sequence, its starting index, its length, its sum and its average.
+- If several sequences have the same sum, select the first one encountered.
+- int numbers[] = {4, -7, 8, 3, -5, 12, 9, 6, 8, 5, -10, 4, -3, 12, 9, 6, 8, 5, -6, 2, 7};
+- Sequence with the greatest sum: 12 9 6 8 5
+Starting index: 5
+Length: 5
+Sum: 40
+Average: 8.00
+
+***
+
 - 
