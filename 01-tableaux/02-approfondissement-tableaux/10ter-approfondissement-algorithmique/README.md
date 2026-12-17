@@ -387,4 +387,29 @@ Average: 8.00
 
 ***
 
+- exercice_36.c: Find and display the contiguous sequence of exactly five elements with the smallest sum in an array.
+- Display the sequence, its starting index, its length, its sum and its average.
+- If several sequences have the same sum, select the first one encountered.
+- int numbers[] = {7, -3, 5, -12, -8, -6, -9, -5, 14, 3, -4, 8, -10, -7, -11, -8, -4, 6, 9, -2, 5};
+- Sequence with the smallest sum: -12 -8 -6 -9 -5
+Starting index: 3
+Length: 5
+Sum: -40
+Average: -8.00
+
+***
+
+- exercice_37.c: Find and display the contiguous sequence of exactly three positive elements with the greatest sum in an array.
+- Display the sequence, its starting index, its length, its sum and its average.
+- If several sequences have the same sum, select the first one encountered.
+- If no valid sequence exists, display an appropriate message.
+- int numbers[] = {-4, 8, 12, 6, -3, 15, 9, 7, 0, 20, -2, 18, 5, 8, -6, 10, 11, 10, -5, 4};
+- Sequence with the greatest sum: 15 9 7
+Starting index: 5
+Length: 3
+Sum: 31
+Average: 10.33
+
+***
+
 - 
