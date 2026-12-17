@@ -412,4 +412,17 @@ Average: 10.33
 
 ***
 
+- exercice_38.c: Find and display the contiguous sequence of exactly three negative elements with the smallest sum in an array.
+- Display the sequence, its starting index, its length, its sum and its average.
+- If several sequences have the same sum, select the first one encountered.
+- If no valid sequence exists, display an appropriate message.
+- int numbers[] = {5, -8, -4, -6, 3, -12, -9, -15, 0, -20, -8, 4, -10, -14, -12, 7, -5, -9, -11, 2};
+- Sequence with the smallest sum: -12 -9 -15
+Starting index: 5
+Length: 3
+Sum: -36
+Average: -12.00
+
+***
+
 - 
