@@ -489,4 +489,15 @@ Average: 14.00
 
 ***
 
+- exercice_44.c: Find the minimum sum of 5 consecutive negative numbers.
+- int numbers[] = {-3, -7, -5, -9, -2, 4, -12, -8, -15, -6, -10, 0, -20, -14, -8, -16, -12, 3, -9, -5, -7, -11, -4};
+- Sliding window.
+- Numbers: -20 -14 -8 -16 -12
+Best_start: 12
+Length: 5
+Sum: -70
+Average: -14.00
+
+***
+
 - 
