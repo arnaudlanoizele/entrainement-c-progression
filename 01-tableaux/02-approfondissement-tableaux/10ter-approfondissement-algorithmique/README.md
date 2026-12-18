@@ -451,4 +451,42 @@ Average: -9.00
 
 ***
 
+- exercice_411.c: Find the maximum sum of 4 consecutive even numbers.
+- int numbers[] = {4, 8, 2, 6, -3, 12, 14, 8, 10, 5, -4, -8, -2, -6, 7, 16, 12, 14, 8, 3};
+- Numbers: 16 12 14 8
+Start: 15
+Length: 4
+Sum: 50
+Average: 12.50
+- Utiliser la méthode sliding window.
+- Les 4 nombres doivent être pairs et consécutifs dans le tableau.
+- Rechercher la somme maximale.
+- Afficher les nombres, l'indice de départ, la longueur, la somme et la moyenne.
+- Utiliser found pour gérer l'absence de fenêtre valide.
+
+***
+
+- exercice_412.c: Find the minimum sum of 4 consecutive odd numbers.
+- Find the minimum sum of 4 consecutive odd numbers.
+- int numbers[] = {-3, -7, -5, -9, 4, -11, -7, -13, -5, 8, 3, 7, 9, 5, 0, -15, -9, -11, -7, 6};
+- Méthode : Sliding window.
+- Numbers: -15 -9 -11 -7
+Best_start: 15
+Length: 4
+Sum: -42
+Average: -10.50
+
+***
+
+- exercice_43.c: Find the maximum sum of 5 consecutive positive numbers.
+- int numbers[] = {3, 7, 5, 9, 2, -4, 12, 8, 15, 6, 10, 0, 20, 14, 8, 16, 12, -3, 9, 5, 7, 11, 4};
+- Méthode : Sliding window.
+- Numbers: 20 14 8 16 12
+Best_start: 12
+Length: 5
+Sum: 70
+Average: 14.00
+
+***
+
 - 
